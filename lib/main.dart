@@ -1,3 +1,4 @@
+import 'package:animation/screens/animation1.dart';
 import 'package:animation/screens/home_screen.dart';
 import 'package:flutter/material.dart';
 
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,
       ),
-      home:const HomeScreen(),
+      home:const Animation1(),
     );
   }
 }
